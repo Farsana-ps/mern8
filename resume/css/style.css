@@ -1,0 +1,146 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #e3e9f8);
+  color: #333;
+  line-height: 1.6;
+  padding: 40px 0;
+}
+
+/* ===== Resume Container ===== */
+.resume {
+  background: #fff;
+  width: 850px;
+  max-width: 92%;
+  margin: auto;
+  padding: 45px 60px;
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.9s ease-in;
+  border-top: 6px solid #5373f0;
+}
+
+/* ===== Header ===== */
+.header {
+  text-align: center;
+  border-bottom: 3px solid #5373f0;
+  padding-bottom: 15px;
+  margin-bottom: 35px;
+}
+
+.name {
+  font-size: 2.4rem;
+  letter-spacing: 1px;
+  color: #1c1c1c;
+  font-weight: 700;
+}
+
+.contact {
+  font-size: 0.95rem;
+  color: #555;
+  margin-top: 6px;
+}
+
+.contact a {
+  color: #5373f0;
+  text-decoration: none;
+  font-weight: 500;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Sections ===== */
+.section {
+  margin-bottom: 28px;
+}
+
+.section-title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #5373f0;
+  border-left: 5px solid #5373f0;
+  padding-left: 12px;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+/* ===== Text ===== */
+.text {
+  font-size: 0.97rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* ===== Entries ===== */
+.entry {
+  margin-bottom: 12px;
+}
+.entry .title {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #1a1a1a;
+}
+.entry .meta {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* ===== Lists ===== */
+.simple, .skill-list {
+  list-style: none;
+  margin-left: 10px;
+}
+
+.simple li, .skill-list li {
+  background: #eef3ff;
+  margin: 6px 0;
+  padding: 9px 14px;
+  border-left: 4px solid #5373f0;
+  border-radius: 8px;
+  font-size: 0.96rem;
+  transition: all 0.3s ease;
+}
+.simple li:hover, .skill-list li:hover {
+  background: #dce6ff;
+}
+
+/* ===== Projects ===== */
+.project {
+  margin-bottom: 12px;
+}
+.project-title {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #222;
+}
+.project-desc {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .resume {
+    padding: 25px 30px;
+  }
+  .name {
+    font-size: 1.8rem;
+  }
+  .section-title {
+    font-size: 1.1rem;
+  }
+}
